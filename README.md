@@ -22,3 +22,6 @@ Create a `README.md` file in your project root. Example:
 git clone <repository-url>
 cd <management> - Frontend React
 cd <backend> - Backend Node.js
+
+## Check Postman API
+Run backend for node form.js file and after check "http://localhost:5000/api/candidates", using the data.
