@@ -19,9 +19,9 @@ Create a `README.md` file in your project root. Example:
 ## Steps to Run Locally
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd <management> - Frontend React
-cd <backend> - Backend Node.js
+git clone https://github.com/Shivamdubey3/management.git
+cd <management> - npm start
+cd <backend> - node form.js
 
 ## Check Postman API
 Run backend for node form.js file and after check "http://localhost:5000/api/candidates", using the data.
