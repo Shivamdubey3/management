@@ -1,0 +1,81 @@
+.status-container {
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+}
+.status-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+.status-table {
+    margin: auto;
+    margin-top: 65px;
+}
+.status-select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+.status-hired {
+    padding: 5px;
+    font-size: 14px;
+    color: #333;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 2px 0;
+    cursor: pointer;
+    display: block;
+}
+.status-pending {
+    padding: 5px;
+    font-size: 14px;
+    color: #333;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 2px 0;
+    cursor: pointer;
+    display: block;
+}
+.status-reviewed {
+    padding: 5px;
+    font-size: 14px;
+    color: #333;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 2px 0;
+    cursor: pointer;
+    display: block;
+}
+.status-pending::focus {
+    background-color: #f0ad4e;
+}
+.status-reviewed:focus {
+    background-color: #f96060;
+}
+.status-hired:focus {
+    background-color: #68e877;
+}
+.status-select {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #000;
+}
+
+.status-pending {
+  background-color: #fff3cd; /* yellow */
+}
+
+.status-reviewed {
+  background-color: #cce5ff; /* blue */
+}
+
+.status-hired {
+  background-color: #d4edda; /* green */
+}
